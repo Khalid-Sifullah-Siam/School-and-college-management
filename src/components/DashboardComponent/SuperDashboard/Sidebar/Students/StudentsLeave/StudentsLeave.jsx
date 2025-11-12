@@ -317,7 +317,7 @@ const StudentsLeave = ({ onBack }) => {
 
                 {/* Add Form */}
                 <div className="p-4 sm:p-6 lg:p-8">
-                    <div className="max-w-2xl mx-auto">
+                    <div className="max-w-full mx-auto">
                         <div className="bg-white rounded-2xl shadow-lg border border-gray-200 p-6 sm:p-8">
                             <form onSubmit={handleSubmit} className="space-y-6">
                                 <div className="bg-blue-50 p-4 rounded-lg mb-6">
